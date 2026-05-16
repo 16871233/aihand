@@ -6,3 +6,4 @@ GitHub Pages entry point:
 
 - `index.html`
 - `privacy-policy.html`
+- `support.html`
